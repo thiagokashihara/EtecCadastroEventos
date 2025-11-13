@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EtecCadastroEventos", "EtecCadastroEventos\EtecCadastroEventos.csproj", "{ADEFF377-D149-426F-A809-B48EDCD25740}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADEFF377-D149-426F-A809-B48EDCD25740}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADEFF377-D149-426F-A809-B48EDCD25740}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADEFF377-D149-426F-A809-B48EDCD25740}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADEFF377-D149-426F-A809-B48EDCD25740}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9183F27B-82E1-4CB5-9DE0-DF764963F059}
+	EndGlobalSection
+EndGlobal

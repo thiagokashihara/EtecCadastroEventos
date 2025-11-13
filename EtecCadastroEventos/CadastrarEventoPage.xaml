@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EtecCadastroEventos.CadastrarEventoPage">
+    <VerticalStackLayout VerticalOptions="CenterAndExpand"
+                     Padding="10"
+                     Spacing="10">
+
+        <Label Text="Cadastro de Evento"
+           FontFamily="Kalam"
+           FontSize="40"
+           TextColor="Yellow"
+           HorizontalOptions="Center" />
+
+        <Frame Padding="10">
+            <VerticalStackLayout VerticalOptions="CenterAndExpand" Spacing="15">
+                <Grid RowDefinitions="Auto, Auto, Auto, Auto, Auto, Auto"
+                  ColumnDefinitions="*, 2*">
+                    <Label Grid.Row="0" Grid.Column="0" Text="Nome:" TextColor="White" />
+                    <Entry Grid.Row="0" Grid.Column="1" x:Name="NomeEvento" Placeholder="Nome do Evento" />
+                    <Label Grid.Row="1" Grid.Column="0" Text="Início:" TextColor="White" />
+                    <DatePicker Grid.Row="1" Grid.Column="1" Format="dd/MM/yyyy" x:Name="DataInicio" />
+                    <Label Grid.Row="2" Grid.Column="0" Text="Término:" TextColor="White" />
+                    <DatePicker Grid.Row="2" Grid.Column="1" Format="dd/MM/yyyy" x:Name="DataFim"/>
+                    <Label Grid.Row="3" Grid.Column="0" Text="Participantes:" TextColor="White" />
+                    <HorizontalStackLayout Grid.Row="3" Grid.Column="1" Spacing="10">
+                        <Label Text="{Binding Value}" TextColor="Yellow" VerticalOptions="Center" BindingContext="{x:Reference stp_participantes}" />
+                        <Stepper x:Name="stp_participantes"
+                             Minimum="1"
+                             Maximum="100"
+                             Increment="1"/>
+                    </HorizontalStackLayout>
+                    <Label Grid.Row="4" Grid.Column="0" Text="Local:" TextColor="White" />
+                    <Entry Grid.Row="4" Grid.Column="1" Placeholder="Local do Evento" x:Name="LocalEvento"/>
+                    <Label Grid.Row="5" Grid.Column="0" Text="Custo:" TextColor="White" />
+                    <Entry Grid.Row="5" Grid.Column="1" Placeholder="Custo por Participante"
+                       Keyboard="Numeric" x:Name="CustoParticipante"/>
+                </Grid>
+                <Button Text="Cadastrar Evento"
+                    BackgroundColor="#007AFF"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Margin="0,20,0,0"
+                    Clicked="OnCadastrarClicked" />
+            </VerticalStackLayout>
+        </Frame>
+    </VerticalStackLayout>
+</ContentPage>
